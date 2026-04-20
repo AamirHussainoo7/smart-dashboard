@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard",
+  "description": "A production-ready intelligence fusion platform for managing, visualizing, and analyzing OSINT, HUMINT, and IMINT data on an interactive map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
